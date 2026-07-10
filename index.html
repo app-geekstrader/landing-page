@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VR00VPJ2WW"></script>
@@ -16,121 +16,336 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Geeks Trader | Predictive Markets</title>
-    <meta name="description" content="You will see predictive markets differently with Geeks Trader.">
+    <title>GeeksTrader | Ladder para Polymarket — 100% grátis</title>
+    <meta name="description" content="Abra qualquer mercado da Polymarket em formato de ladder vertical e veja o peso real do dinheiro em cada preço. Grátis, para sempre.">
+    <link rel="canonical" href="https://geekstrader.com/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://geekstrader.com/">
+    <meta property="og:site_name" content="GeeksTrader">
+    <meta property="og:title" content="GeeksTrader | Ladder para Polymarket — 100% grátis">
+    <meta property="og:description" content="Abra qualquer mercado da Polymarket em formato de ladder vertical e veja o peso real do dinheiro em cada preço. Grátis, para sempre.">
+    <meta property="og:image" content="https://geekstrader.com/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GeeksTrader | Ladder para Polymarket — 100% grátis">
+    <meta name="twitter:description" content="Abra qualquer mercado da Polymarket em formato de ladder vertical e veja o peso real do dinheiro em cada preço. Grátis, para sempre.">
+    <meta name="twitter:image" content="https://geekstrader.com/assets/og-image.png">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "GeeksTrader",
+        "url": "https://geekstrader.com/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "description": "Ferramenta gratuita que abre qualquer mercado da Polymarket em formato de ladder vertical, mostrando o peso real do dinheiro em cada preço.",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "GeeksTrader",
+            "url": "https://geekstrader.com/",
+            "logo": "https://geekstrader.com/assets/apple-touch-icon.png",
+            "sameAs": [
+                "https://www.youtube.com/@Geekstrader",
+                "https://www.instagram.com/geekstrader"
+            ]
+        }
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Rajdhani:wght@700&family=Orbitron:wght@900&family=Exo+2:wght@800;900&family=Saira+Condensed:wght@900&family=Teko:wght@700&family=Chakra+Petch:wght@700&family=Russo+One&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.10/build/css/intlTelInput.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="background-effects">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
-    </div>
 
-    <nav class="navbar glass-effect">
-        <div class="container nav-container">
-            <div class="brand">
-                <img src="assets/oficial_sem_fundo.png" alt="Geeks Trader Logo" class="brand-logo">
-                <span class="logo-text">GEEKS<span class="highlight">TRADER</span></span>
+    <nav class="navbar">
+        <div class="brand">
+            <img src="assets/logo-nav.png" alt="GeeksTrader Logo" class="brand-logo">
+            <span class="logo-text">GEEKS<span class="highlight">TRADER</span></span>
+        </div>
+        <div class="nav-right">
+            <div class="nav-links">
+                <a href="#recursos" data-i18n="nav-features">Recursos</a>
+                <a href="#como-funciona" data-i18n="nav-how">Como funciona</a>
+                <a href="#depoimentos" data-i18n="nav-testimonials">Depoimentos</a>
             </div>
             <div class="language-selector">
-                <button class="lang-btn active" data-lang="en">EN</button>
-                <button class="lang-btn" data-lang="pt">PT</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn active" data-lang="pt">PT</button>
                 <button class="lang-btn" data-lang="es">ES</button>
             </div>
+            <a href="https://app.geekstrader.com/?utm_source=landing&amp;utm_medium=cta&amp;utm_campaign=acesse_gratis&amp;utm_content=navbar" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-nav cta-app" data-cta-position="navbar" data-i18n="nav-cta">Acesse agora grátis</a>
         </div>
     </nav>
 
-    <main class="container">
-        <section class="hero">
-            <div class="hero-header">
-                <div class="badge glass-effect" data-i18n="hero-badge">Polymarket Tool Coming Soon</div>
-                <h1 class="hero-title" data-i18n="hero-title">
-                    You will see predictive markets <span class="highlight">differently</span>
-                </h1>
+    <header class="hero">
+        <div class="badge">
+            <span class="badge-dot"></span>
+            <span data-i18n="hero-badge">Ferramenta 100% gratuita para operar na Polymarket</span>
+        </div>
+        <h1 class="hero-title" data-i18n="hero-title">A Polymarket evoluiu.</h1>
+        <p class="hero-title-highlight highlight" data-i18n="hero-title-highlight">Sua forma de operar também&nbsp;deveria.</p>
+        <p class="hero-tagline" data-i18n="hero-tagline">Pare de operar olhando apenas o preço, comece a operar olhando o dinheiro.</p>
+        <p class="hero-subtitle" data-i18n="hero-subtitle">A maioria perde porque enxerga o mercado tarde demais. Você está operando a Polymarket praticamente no escuro. Veja a liquidez real, com uma Ladder Profissional — <strong>grátis&nbsp;para&nbsp;sempre</strong>.</p>
+        <div class="hero-actions">
+            <a href="https://app.geekstrader.com/?utm_source=landing&amp;utm_medium=cta&amp;utm_campaign=acesse_gratis&amp;utm_content=hero" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-hero cta-app" data-cta-position="hero" data-i18n="hero-cta">Acesse agora grátis →</a>
+            <span class="hero-note" data-i18n="hero-note">100% grátis · sem cartão · beta aberto</span>
+        </div>
+        <div class="hero-referral">
+            <a href="https://polymarket.com/?r=geekstraderoficial" target="_blank" rel="noopener sponsored" class="referral-pill cta-polymarket" data-i18n="hero-referral">Ainda não tem conta na Polymarket? Crie a sua →</a>
+        </div>
+    </header>
+
+    <section class="ladder-section">
+        <h2 class="ladder-title">GEEKS<span class="highlight">TRADER</span></h2>
+        <p class="ladder-subtitle" data-i18n="ladder-subtitle">Velocidade, transparência e melhores preços: acompanhe o book em tempo real, veja o peso do dinheiro em cada nível e execute direto na escada.</p>
+        <div class="ladder-showcase">
+            <figure class="ladder-shot">
+                <img src="assets/ladder-over-under.png" alt="Ladder GeeksTrader — mercado Over/Under 2.5 com liquidez real por preço" loading="lazy">
+            </figure>
+            <figure class="ladder-shot">
+                <img src="assets/ladder-bitcoin.png" alt="Ladder GeeksTrader — mercado Bitcoin Up or Down com liquidez real por preço" loading="lazy">
+            </figure>
+        </div>
+        <p class="ladder-caption" data-i18n="ladder-footer">O ladder mostra o peso do dinheiro em cada preço — não só o número da odd</p>
+    </section>
+
+    <section class="features" id="recursos">
+        <div class="section-head">
+            <h2 data-i18n="features-title">Tudo que você precisa para operar na Polymarket</h2>
+            <p data-i18n="features-subtitle">Recursos criados para dar vantagem real em mercados preditivos — sem custo nenhum.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B8FF3C" stroke-width="1.8" stroke-linecap="round"><path d="M4 19V9"></path><path d="M11 19V5"></path><path d="M18 19v-7"></path></svg></div>
+                <h3 data-i18n="feature-1-title">Ladder Vertical</h3>
+                <p data-i18n="feature-1-desc">Veja qualquer mercado em formato de escada, com todos os níveis de preço YES e NO lado a lado.</p>
             </div>
-            
-            <div class="hero-body">
-                <div class="hero-content">
-                    <p class="hero-subtitle" data-i18n="hero-subtitle">
-                        Advanced software to operate with precision on Polymarket. Forecast outcomes, analyze trends, and engage with the future of predictive platforms with an analytical edge.
-                    </p>
-                    <div class="hero-actions">
-                        <button class="btn btn-primary" id="btn-request" data-i18n="btn-primary">Request Access</button>
-                        <span class="coming-soon-text" data-i18n="text-coming-soon">More news coming soon</span>
+            <div class="feature-card">
+                <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B8FF3C" stroke-width="1.8"><rect x="3" y="10" width="6" height="10" rx="1"></rect><rect x="9" y="4" width="6" height="16" rx="1"></rect><rect x="15" y="13" width="6" height="7" rx="1"></rect></svg></div>
+                <h3 data-i18n="feature-2-title">Peso do Dinheiro</h3>
+                <p data-i18n="feature-2-desc">O tamanho das ordens em cada preço vira uma barra visual — dá pra ver onde o dinheiro grande está.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="#B8FF3C"><path d="M13 2 3 14h7l-1 8 10-12h-7z"></path></svg></div>
+                <h3 data-i18n="feature-3-title">Execução na Própria Ladder</h3>
+                <p data-i18n="feature-3-desc">Compre e venda direto na escada, sem trocar de tela e sem perder o timing do mercado.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B8FF3C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="5" x2="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg></div>
+                <h3 data-i18n="feature-4-title">Menores Taxas</h3>
+                <p data-i18n="feature-4-desc">Temos as menores taxas da Polymarket — isso faz muita diferença no longo prazo.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works" id="como-funciona">
+        <h2 data-i18n="how-title">Como funciona</h2>
+        <div class="steps-grid">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3 data-i18n="step-1-title">Crie sua conta grátis</h3>
+                <p><span data-i18n="step-1-desc">Sem cartão, sem taxa. Acesso liberado na hora ao painel do GeeksTrader.</span> <a href="https://polymarket.com/?r=geekstraderoficial" target="_blank" rel="noopener sponsored" class="step-link cta-polymarket" data-i18n="step-1-link">Ainda não tem conta na Polymarket? Crie aqui.</a></p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3 data-i18n="step-2-title">Abra o ladder do mercado</h3>
+                <p data-i18n="step-2-desc">Escolha qualquer mercado da Polymarket e veja a escada vertical de preços na hora.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3 data-i18n="step-3-title">Veja o peso do dinheiro e opere</h3>
+                <p data-i18n="step-3-desc">Identifique onde o volume está concentrado no ladder e opere direto na escada, com mais segurança.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="comparison">
+        <h2 data-i18n="compare-title">Sozinho na Polymarket vs. com GeeksTrader</h2>
+        <p class="section-sub" data-i18n="compare-subtitle">A mesma Polymarket. Uma vantagem analítica completamente diferente.</p>
+        <div class="compare-grid">
+            <div class="compare-card compare-without">
+                <div class="compare-label" data-i18n="compare-without-label">Sozinho na Polymarket</div>
+                <div class="compare-items">
+                    <div class="compare-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(244,246,238,0.35)" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg><span data-i18n="compare-without-1">Só vê o preço, não o peso do dinheiro</span></div>
+                    <div class="compare-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(244,246,238,0.35)" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg><span data-i18n="compare-without-2">Sem visualização em ladder vertical</span></div>
+                    <div class="compare-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(244,246,238,0.35)" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg><span data-i18n="compare-without-3">Sem alertas de movimento de odds</span></div>
+                    <div class="compare-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="rgba(244,246,238,0.35)" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg><span data-i18n="compare-without-4">Decisão baseada só no feeling</span></div>
+                </div>
+            </div>
+            <div class="compare-card compare-with">
+                <div class="compare-badge" data-i18n="compare-free">GRÁTIS</div>
+                <div class="compare-label" data-i18n="compare-with-label">Com GeeksTrader</div>
+                <div class="compare-items">
+                    <div class="compare-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B8FF3C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg><span data-i18n="compare-with-1">Ladder vertical com peso do dinheiro por preço</span></div>
+                    <div class="compare-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B8FF3C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg><span data-i18n="compare-with-2">Alertas de odds em tempo real</span></div>
+                    <div class="compare-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B8FF3C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg><span data-i18n="compare-with-3">Histórico completo de cada mercado</span></div>
+                    <div class="compare-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#B8FF3C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg><span data-i18n="compare-with-4">Decisão com o book inteiro à vista</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="depoimentos">
+        <h2 data-i18n="testimonials-title">Quem já está usando, aprova</h2>
+        <div class="testimonials-marquee">
+            <div class="testimonials-track">
+                <div class="testimonial-card">
+                    <p data-i18n="testimonial-1">"Uso a Polymarket há meses, mas só depois do ladder do GeeksTrader comecei a enxergar o peso do dinheiro antes de operar."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">RM</div>
+                        <div><div class="author-name">Rafael M.</div><div class="author-role" data-i18n="testimonial-1-role">Trader esportivo</div></div>
                     </div>
                 </div>
-                
-                <div class="hero-visual">
-                    <img src="assets/ladder_final_esquerd_semfundo.png" alt="Polymarket Platform" class="hero-image">
+                <div class="testimonial-card">
+                    <p data-i18n="testimonial-2">"É gratuito de verdade, o que já me surpreendeu. Ver a escada de preços em tempo real virou parte da minha rotina diária."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">FA</div>
+                        <div><div class="author-name">Fernanda A.</div><div class="author-role" data-i18n="testimonial-2-role">Trader cripto</div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p data-i18n="testimonial-3">"Entrei no beta só por curiosidade e virou minha principal ferramenta pra acompanhar mercados de política e eleições."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">LT</div>
+                        <div><div class="author-name">Lucas T.</div><div class="author-role" data-i18n="testimonial-3-role">Early adopter</div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p data-i18n="testimonial-4">"Operava no escuro sem perceber. Com o ladder consigo ver onde o dinheiro grande está posicionado e ajustar minha entrada."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">MC</div>
+                        <div><div class="author-name">Marina C.</div><div class="author-role" data-i18n="testimonial-4-role">Analista de dados</div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p data-i18n="testimonial-5">"Já testei várias ferramentas pagas e nenhuma mostrava a profundidade do book desse jeito. Virou aba fixa no meu navegador."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">DR</div>
+                        <div><div class="author-name">Diego R.</div><div class="author-role" data-i18n="testimonial-5-role">Trader de eleições</div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p data-i18n="testimonial-6">"Sou iniciante em mercados preditivos e o GeeksTrader me ajudou a entender como os preços se movem antes de arriscar meu dinheiro."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">PS</div>
+                        <div><div class="author-name">Paula S.</div><div class="author-role" data-i18n="testimonial-6-role">Iniciante em preditivos</div></div>
+                    </div>
+                </div>
+                <!-- Cópia dos cards para o loop contínuo do scroll automático -->
+                <div class="testimonial-card" aria-hidden="true">
+                    <p data-i18n="testimonial-1">"Uso a Polymarket há meses, mas só depois do ladder do GeeksTrader comecei a enxergar o peso do dinheiro antes de operar."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">RM</div>
+                        <div><div class="author-name">Rafael M.</div><div class="author-role" data-i18n="testimonial-1-role">Trader esportivo</div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card" aria-hidden="true">
+                    <p data-i18n="testimonial-2">"É gratuito de verdade, o que já me surpreendeu. Ver a escada de preços em tempo real virou parte da minha rotina diária."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">FA</div>
+                        <div><div class="author-name">Fernanda A.</div><div class="author-role" data-i18n="testimonial-2-role">Trader cripto</div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card" aria-hidden="true">
+                    <p data-i18n="testimonial-3">"Entrei no beta só por curiosidade e virou minha principal ferramenta pra acompanhar mercados de política e eleições."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">LT</div>
+                        <div><div class="author-name">Lucas T.</div><div class="author-role" data-i18n="testimonial-3-role">Early adopter</div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card" aria-hidden="true">
+                    <p data-i18n="testimonial-4">"Operava no escuro sem perceber. Com o ladder consigo ver onde o dinheiro grande está posicionado e ajustar minha entrada."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">MC</div>
+                        <div><div class="author-name">Marina C.</div><div class="author-role" data-i18n="testimonial-4-role">Analista de dados</div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card" aria-hidden="true">
+                    <p data-i18n="testimonial-5">"Já testei várias ferramentas pagas e nenhuma mostrava a profundidade do book desse jeito. Virou aba fixa no meu navegador."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">DR</div>
+                        <div><div class="author-name">Diego R.</div><div class="author-role" data-i18n="testimonial-5-role">Trader de eleições</div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card" aria-hidden="true">
+                    <p data-i18n="testimonial-6">"Sou iniciante em mercados preditivos e o GeeksTrader me ajudou a entender como os preços se movem antes de arriscar meu dinheiro."</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">PS</div>
+                        <div><div class="author-name">Paula S.</div><div class="author-role" data-i18n="testimonial-6-role">Iniciante em preditivos</div></div>
+                    </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section class="features">
-            <div class="feature-card glass-effect">
-                <div class="feature-icon">🔮</div>
-                <h3 class="feature-title" data-i18n="feature-1-title">Predictive Intelligence</h3>
-                <p class="feature-desc" data-i18n="feature-1-desc">Harness advanced analytics to evaluate probabilities and make data-driven decisions on global events.</p>
-            </div>
-            <div class="feature-card glass-effect">
-                <div class="feature-icon">⚡</div>
-                <h3 class="feature-title" data-i18n="feature-2-title">Real-Time Execution</h3>
-                <p class="feature-desc" data-i18n="feature-2-desc">Connect directly to Polymarket and execute your predictions with minimal latency and high reliability.</p>
-            </div>
-            <div class="feature-card glass-effect">
-                <div class="feature-icon">🔒</div>
-                <h3 class="feature-title" data-i18n="feature-3-title">Analytical Edge</h3>
-                <p class="feature-desc" data-i18n="feature-3-desc">Access to historical data, trend analysis, and volume metrics to stay ahead of the market sentiment.</p>
-            </div>
-        </section>
-    </main>
+    <section class="final-cta">
+        <h2 data-i18n="cta-title">Comece agora. É grátis.</h2>
+        <p data-i18n="cta-subtitle">Sem cartão de crédito. Sem pegadinha. Acesso completo à ferramenta de mercados preditivos.</p>
+        <a href="https://app.geekstrader.com/?utm_source=landing&amp;utm_medium=cta&amp;utm_campaign=acesse_gratis&amp;utm_content=final_cta" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-hero cta-app" data-cta-position="final_cta" data-i18n="cta-button">Acesse agora grátis →</a>
+        <div><a href="https://polymarket.com/?r=geekstraderoficial" target="_blank" rel="noopener sponsored" class="cta-referral cta-polymarket" data-i18n="cta-referral">Ainda não tem conta na Polymarket? Crie a sua →</a></div>
+    </section>
+
+    <p class="risk-disclaimer" data-i18n="footer-disclaimer">A GeeksTrader é uma ferramenta para operar na Polymarket. Não nos responsabilizamos por eventuais perdas financeiras decorrentes das operações realizadas pelo usuário. Opere com responsabilidade.</p>
 
     <footer class="footer">
-        <div class="container">
-            <div class="social-links">
-                <a href="https://www.youtube.com/@Geekstrader" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                    </svg>
-                </a>
-                <a href="https://www.instagram.com/geekstrader" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-                    </svg>
-                </a>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="brand">
+                    <img src="assets/logo-nav.png" alt="GeeksTrader Logo" class="brand-logo brand-logo-sm">
+                    <span class="logo-text logo-text-sm">GEEKS<span class="highlight">TRADER</span></span>
+                </div>
+                <p data-i18n="footer-desc">Ferramenta independente de análise para mercados preditivos. Não afiliada à Polymarket.</p>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/@Geekstrader" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/geekstrader" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                </div>
             </div>
-            <p data-i18n="footer-text">&copy; 2026 Geeks Trader. All rights reserved. Not affiliated with Polymarket.</p>
+            <div class="footer-col">
+                <div class="footer-col-title" data-i18n="footer-product">Produto</div>
+                <a href="#recursos" data-i18n="nav-features">Recursos</a>
+                <a href="#como-funciona" data-i18n="nav-how">Como funciona</a>
+                <a href="#depoimentos" data-i18n="nav-testimonials">Depoimentos</a>
+                <a href="https://polymarket.com/?r=geekstraderoficial" target="_blank" rel="noopener sponsored" class="footer-link-highlight cta-polymarket" data-i18n="footer-polymarket">Criar conta na Polymarket</a>
+            </div>
+            <div class="footer-col">
+                <div class="footer-col-title" data-i18n="footer-company">Empresa</div>
+                <a href="https://www.youtube.com/@Geekstrader" target="_blank" rel="noopener noreferrer">YouTube</a>
+                <a href="https://www.instagram.com/geekstrader" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div data-i18n="footer-text">© 2026 GeeksTrader. Todos os direitos reservados. Não afiliado à Polymarket.</div>
+            <div class="footer-langs">EN · PT · ES</div>
         </div>
     </footer>
 
-    <div id="accessModal" class="modal">
-        <div class="modal-content glass-effect">
-            <span class="close-btn">&times;</span>
-            <h2 data-i18n="modal-title">Request Access</h2>
-            <form id="accessForm">
-                <div class="form-group">
-                    <label for="name" data-i18n="modal-name">Name</label>
-                    <input type="text" id="name" required class="glass-input">
-                </div>
-                <div class="form-group">
-                    <label for="email" data-i18n="modal-email">Email</label>
-                    <input type="email" id="email" required class="glass-input">
-                </div>
-                <div class="form-group">
-                    <label for="phone" data-i18n="modal-phone">Phone</label>
-                    <input type="tel" id="phone" required class="glass-input">
-                </div>
-                <button type="submit" class="btn btn-primary btn-block" data-i18n="modal-submit">Submit Request</button>
-            </form>
-        </div>
-    </div>
-
-    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.10/build/js/intlTelInput.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
