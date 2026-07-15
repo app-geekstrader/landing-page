@@ -1,3 +1,11 @@
+@font-face {
+    font-family: 'Russo One';
+    src: url('assets/RussoOne-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     --bg: #0A0C09;
     --panel: #10130C;
@@ -93,23 +101,24 @@ a:hover {
 }
 
 .brand-logo {
-    height: 40px;
+    height: 28px;
     width: auto;
 }
 
 .brand-logo-sm {
-    height: 30px;
+    height: 21px;
 }
 
 .logo-text {
-    font-weight: 800;
-    font-size: 18px;
+    font-family: 'Russo One', 'Inter', system-ui, sans-serif;
+    font-weight: 400;
+    font-size: 26px;
     letter-spacing: -0.02em;
     color: var(--ink);
 }
 
 .logo-text-sm {
-    font-size: 15px;
+    font-size: 22px;
 }
 
 .nav-right {
@@ -284,7 +293,8 @@ a:hover {
 }
 
 .ladder-title {
-    font-weight: 900;
+    font-family: 'Russo One', 'Inter', system-ui, sans-serif;
+    font-weight: 400;
     font-size: clamp(36px, 5.5vw, 60px);
     letter-spacing: -0.02em;
     color: var(--ink);
