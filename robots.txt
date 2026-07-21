@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://geekstrader.com/sitemap.xml
+Sitemap: https://www.geekstrader.com/sitemap.xml
